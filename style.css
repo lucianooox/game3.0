@@ -1,0 +1,109 @@
+body {
+  background-image: url("https://media.giphy.com/media/yr7n0u3qzO9nG/giphy.gif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: antiquewhite;
+  font-family: initial;
+  text-align: center;
+  color: greenyellow;
+  font-family: fantasy;
+}
+
+img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 20px auto;
+}
+
+
+.resultado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid black;
+  border-radius: 40px;
+  box-shadow: 0 8px 8px darkgray;
+  background-color: rgba(255, 0, 0, 0.575);
+  padding: 20px;
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0.7;
+}
+
+.botao {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: center;
+  margin: 60px auto 0 auto;
+  border: 2px solid black;
+  border-radius: 40px;
+  box-shadow: 0 8px 8px darkgray;
+  background-color: rgba(255, 0, 0, 0.575);
+  padding: 20px;
+  width: 90%;
+  max-width: 800px;
+  opacity: 0.7;
+}
+
+input {
+  border-radius: 50px;
+  border: 2px solid darkgrey;
+  box-shadow: 0 50px 50px black;
+  font-size: 25px;
+  width: 80%;
+  max-width: 300px;
+  padding: 10px;
+}
+
+button {
+  background-color: orange;
+  border: 2px dotted black;
+  border-radius: 50px;
+  font-size: 20px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logo img{
+  width: auto;
+  height: 600px;
+  opacity: 0.7 ;
+}
+
+.logo h1{
+  font-size: 55px;
+  font-family: cursive;
+  color:greenyellow ;
+
+}
+
+.saudacao p{
+  font-size: 30px;
+
+}
+
+/*Responsividade para celulares*/
+
+@media (max-width: 600px){
+  h1{
+    font-size: 22px;
+  }
+  h2{
+    font-size: 18px;
+  }
+  .botao{
+    flex-direction: column;
+    gap: 10px;
+  }
+  input{
+    font-size: 18px;
+  }
+  button{
+    width: 100%;
+  }
+}

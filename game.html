@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jogo do Numero Secreto</title>
+</head>
+
+<body>
+    <h1>Bem vindo ao Jogo do Número Secreto!</h1>
+    <h2>Chute e veja sua sorte</h2>
+
+    <div class="resultado">
+        <input type="number" id="chute" placeholder="Chute um valor!">
+        <p id="batata">O resultado é:</p>
+        <img id="cabra" src="https://i.imgur.com/jdAGs.gif" alt="">
+    </div>
+
+    <div class="botao">
+        <p>escolha um número de 0 a 10</p>
+        <button onclick="start()">Start</button>
+        <button onclick="reset()">Reset</button>
+    </div>
+
+    <p>Total de tentativas: <span id="totalTentativas">0</span></p>
+
+    <audio id="acerto" src="som1.mp3"></audio>
+    <audio id="erro" src="som2.mp3"></audio>
+    <audio id="espera" src="som3.mp3"></audio>
+    <audio id="vixi" src="som4.mp3"></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
